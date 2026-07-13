@@ -1,6 +1,7 @@
-package com.example.entity;
+package com.cognizant.jpa_hibernate_spring_data_jpa;
 
-import javax.persistence.*;
+import jakarta.persistence.*;
+
 
 @Entity
 @Table(name = "employees")
