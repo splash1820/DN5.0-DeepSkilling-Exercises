@@ -32,3 +32,6 @@ gen/
 
 ### Maven ###
 target/
+
+node_modules/
+jspm_packages/
